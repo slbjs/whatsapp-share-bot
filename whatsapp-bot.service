@@ -1,0 +1,14 @@
+[Unit]
+Description=WhatsApp Link Share Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/root/whatsapp-share-bot
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=10
+RestartPreventExitStatus=78
+
+[Install]
+WantedBy=multi-user.target
