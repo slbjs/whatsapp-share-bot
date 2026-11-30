@@ -16,10 +16,10 @@ import qrcode from 'qrcode-terminal'
 
 // ====================== EDIT THIS PART ======================
 export const CONFIG = {
-  MONGO_URI: 'PUT_YOUR_MONGODB_ATLAS_URI_HERE',
-  DB_NAME: 'whatsapp_share_bot',
+  MONGO_URI: 'mongodb+srv://pasindubhagya733:QN8odFqc2mz0Z7K4@cluster0.lhimv.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0',
+  DB_NAME: 'RenameTg',
   // Your own number(s), with country code, digits only. Example: '94771234567'
-  OWNER_NUMBERS: ['94XXXXXXXXX'],
+  OWNER_NUMBERS: ['94707627284'],
   // BOT number for pairing-code login (digits only). Leave '' to use a QR code.
   PAIRING_NUMBER: '',
   AUTH_FOLDER: './auth_session',
